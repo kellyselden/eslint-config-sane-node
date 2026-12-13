@@ -1,15 +1,13 @@
-'use strict';
-
-const {
+import {
   defineConfig,
-} = require('@eslint/config-helpers');
+} from '@eslint/config-helpers';
 
-const jsonFiles = require('eslint-plugin-json-files');
-const node = require('eslint-plugin-n');
-const sane = require('eslint-config-sane');
+import jsonFiles from 'eslint-plugin-json-files';
+import node from 'eslint-plugin-n';
+import sane from 'eslint-config-sane';
 
-module.exports = defineConfig([
-  node.configs['flat/recommended-script'],
+export default defineConfig([
+  node.configs['flat/recommended-module'],
   sane,
   {
     files: [
