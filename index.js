@@ -17,6 +17,7 @@ export default defineConfig([
     ],
     rules: {
       'strict': 'error',
+      'n/prefer-node-protocol': 'error',
     },
   },
   {
